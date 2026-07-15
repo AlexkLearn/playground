@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Rock | Paper | Scissors </title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+	<nav class="nav">
+		<h1>Rocky</h1>
+		<button id="reset">Reset Game</button>
+	</nav>
+
+	<main class="main">
+		<div class="btns">
+			<button id="rock" value="Rock">
+				👊
+			</button>
+			<button id="paper" value="Paper">
+				🖐
+			</button>
+			<button id="scissors" value="Scissors">
+				✌
+			</button>
+		</div>
+
+		<p id="start-text">Start playing to view scores...</p>
+		
+		<div class="details" id="details">
+			<div class="results">
+				<p class="result-p" id="result"></p>
+				<p id="moves"></p>
+			</div>
+			<div class="results-history" id="results-history">
+				<p>
+					Wins: <span id="wins">0</span>
+				</p>
+				<p>
+					Draws: <span id="draws">0</span>
+				</p>
+				<p>
+					Losses: <span id="losses">0</span>
+				</p>
+			</div>
+		</div>
+	</main>
+
+	<script src="index.js"></script>
+
+</body>
+</html>
